@@ -1,0 +1,13 @@
+{
+  "name": "concurrent-file-manager",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cluster.js",
+  "scripts": {
+   "start:single": "node server.js",
+   "start:cluster": "node cluster.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
